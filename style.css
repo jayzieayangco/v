@@ -1,0 +1,48 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #ffffff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+#valentine-message {
+    position: absolute;
+    top: 10%;
+    width: 100%;
+    text-align: center;
+    z-index: 20;
+    color: #334155;
+    pointer-events: none;
+    animation: fadeOutMessage 5s forwards;
+}
+
+#valentine-message h1 { font-weight: 400; font-size: 1.5rem; margin-bottom: 5px; }
+#valentine-message p { font-weight: 300; font-size: 0.9rem; color: #64748b; }
+
+#ui-layer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color: #94a3b8;
+    z-index: 10;
+    pointer-events: none;
+    letter-spacing: 3px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+@keyframes fadeOutMessage {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    85% { opacity: 1; }
+    100% { opacity: 0; visibility: hidden; }
+}
+
+#flowerCanvas {
+    display: block;
+    touch-action: none;
+}
